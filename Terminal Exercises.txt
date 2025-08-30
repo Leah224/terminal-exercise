@@ -29,13 +29,13 @@ What does the man command do?
 
 -Windows alternative: help or command /?
 
--Scroll with arrows; exit with q (Linux/Mac only).
+
 
 ls flags:
 
--l: Shows detailed info (long format).
+-l: Shows detailed info 
 
--a: Shows all files, including hidden.
+-a: Shows all files, including hidden
 
 Jump between words in terminal:
 
@@ -59,7 +59,7 @@ Terminal: the application where you type commands.
 
 Shell: the program that executes commands (e.g., PowerShell, cmd.exe).
 
-Absolute path: Full path from root. Example: C:\Users\Leah\Documents\first\another.txt
+Absolute path: Full path from root. Example: C:\Users...
 
 Relative path: Path from current directory. Example: first\another.txt
 
@@ -71,7 +71,7 @@ Flag: Option that changes command behavior. Examples:
 
 -l (long listing)
 
-rm flags (Windows equivalent del / rmdir flags`):
+rm flags (Windows equivalent del / rmdir flags):
 
 -r: Remove directories recursively (/S in Windows rmdir)
 
