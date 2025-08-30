@@ -1,0 +1,78 @@
+
+
+mkdir first
+
+
+cd first
+
+
+type nul > person.txt
+
+
+ren person.txt another.txt
+
+copy another.txt copy.txt
+
+
+del copy.txt
+
+
+cd ..
+xcopy first second /E /I
+
+rmdir /S /Q second
+
+
+What does the man command do?
+
+-Shows the manual page for a command.
+
+-Windows alternative: help or command /?
+
+-Scroll with arrows; exit with q (Linux/Mac only).
+
+ls flags:
+
+-l: Shows detailed info (long format).
+
+-a: Shows all files, including hidden.
+
+Jump between words in terminal:
+
+Ctrl + Left Arrow / Ctrl + Right Arrow
+
+Go to the end of a line:
+
+End key
+
+Move to the beginning of the line:
+
+Home key
+
+Delete a word at a time:
+
+Ctrl + Backspace
+
+Difference between terminal and shell:
+
+Terminal: the application where you type commands.
+
+Shell: the program that executes commands (e.g., PowerShell, cmd.exe).
+
+Absolute path: Full path from root. Example: C:\Users\Leah\Documents\first\another.txt
+
+Relative path: Path from current directory. Example: first\another.txt
+
+Flag: Option that changes command behavior. Examples:
+
+-r (recursive)
+
+-f (force)
+
+-l (long listing)
+
+rm flags (Windows equivalent del / rmdir flags`):
+
+-r: Remove directories recursively (/S in Windows rmdir)
+
+-f: Force delete without confirmation (/Q in Windows rmdir)
